@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090e1b">
+<title>Une petite parenthèse pour Eugénie — Nathan</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Caveat:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="progress"><i id="bar"></i></div>
+<header><span class="brand">✿ UNE INVITATION SPÉCIALE</span><span>POUR CANDICE</span><button id="soundToggle" class="quiet">♫ Ambiance</button></header>
+<main id="home" class="wizard">
+<section class="wizard-step hero section">
+  <div class="hero-petals">✿　✧　❀</div>
+  <div class="eyebrow">UNE INVITATION UN PEU DIFFÉRENTE · ÉDITION SPÉCIALE</div>
+  <h1>Madame Eugénie,<br><em>et si on écrivait</em><br>le premier chapitre ?</h1>
+  <p class="lead">Je pouvais t'envoyer un simple « salut, ça va ? »… mais j'ai préféré créer une petite expérience rien que pour toi. Il paraît que je ne sais pas faire les choses à moitié. 😂</p>
+  <div class="hero-actions"><button class="button primary" type="button" id="startExperience">Commencer l’expérience <span>→</span></button></div>
+  <div class="hero-note">À découvrir avec un petit sourire. Tu peux passer chaque question : aucune pression, juste une envie sincère de te connaître. ♡</div>
+  <div class="scroll-mark">UNE ÉTAPE À LA FOIS · À TON RYTHME ♡</div>
+</section>
+
+<section class="wizard-step section intro" id="intro">
+  <div class="section-head"><span>01 · QUI EST DERRIÈRE CE SITE ?</span><h2>Petite présentation : <em>Nathan.</em></h2><p>Avant de te poser des questions, je vais quand même me présenter. L'équité, c'est important.</p></div>
+  <div class="intro-card">
+    <div class="portrait">N<span>✦</span></div>
+    <div><div class="script">Enchanté, moi c'est Nathan.</div><p>Je suis quelqu'un de curieux et ambitieux, qui aime apprendre, découvrir et rire. J'aime les projets qui ont du sens, les conversations qui durent et les petites attentions qui font la différence. Et oui, j'ai probablement passé beaucoup trop de temps sur ce site. 😭</p><p>J'accorde beaucoup d'importance au respect, à la sincérité, à la loyauté et à la communication. Je ne prétends pas être parfait : je peux aussi faire une blague nulle et rire tout seul.</p><p class="soft">En résumé : un peu de curiosité, beaucoup d'humour et une tendance à transformer une idée simple en projet informatique.</p></div>
+  </div>
+  <div class="three-facts"><article><b>💻</b><strong>Le côté curieux</strong><span>Oui, j'ai transformé une idée en site web au lieu de faire simple.</span></article><article><b>😂</b><strong>Le côté humour</strong><span>La qualité des blagues reste à évaluer par un jury indépendant.</span></article><article><b>🌷</b><strong>Le côté attentionné</strong><span>J'aime faire plaisir avec des petites attentions.</span></article></div>
+</section>
+
+<section class="wizard-step section video-section" id="pause">
+  <div class="section-head"><span>02 · PAUSE CINÉMA</span><h2>Une petite pause <em>tout en douceur.</em></h2><p>Parce qu'un site sans vidéo, c'est comme un bouquet sans fleurs. Bon, techniquement ça se discute.</p></div>
+  <div class="video-frame">
+    <video id="flowerVideo" controls playsinline preload="metadata" poster="assets/moment-pause-poster.webp">
+      <source src="assets/moment-de-pause.mp4" type="video/mp4">
+      Ton navigateur ne prend pas en charge la vidéo.
+    </video>
+    <div class="video-caption"><span>✿</span><div><b>Quelques secondes de douceur</b><small>La vidéo se lance seulement si tu appuies sur lecture.</small></div></div>
+  </div>
+  <p class="tiny-center">Aucune musique imposée. Tu gardes le contrôle du volume. 🎧</p>
+</section>
+
+<section class="wizard-step section questions" id="questions">
+  <div class="section-head"><span>03 · ON FAIT CONNAISSANCE</span><h2>Quelques questions, <em>sans interrogatoire.</em></h2><p>Tu peux répondre à ce que tu veux, passer une question ou écrire un roman. Je ne note pas les copies.</p></div>
+  <div class="question-grid">
+    <article class="question-card"><label for="q_name">1. Comment tu préfères qu'on t'appelle ?</label><input id="q_name" data-k="prenom" placeholder="Eugénie, un surnom, autre…"></article>
+    <article class="question-card"><label for="q_three">2. Trois mots pour te décrire ?</label><input id="q_three" data-k="troisMots" placeholder="À toi de jouer…"></article>
+    <article class="question-card"><label for="q_laugh">3. Qu'est-ce qui te fait rire à tous les coups ?</label><textarea id="q_laugh" data-k="rire" placeholder="Humour noir, memes, situations absurdes…"></textarea></article>
+    <article class="question-card"><label for="q_music">4. Le son que tu peux écouter en boucle ?</label><input id="q_music" data-k="musique" placeholder="Un artiste ou une chanson…"></article>
+    <article class="question-card"><label for="q_food">5. Ton plat ou dessert préféré ?</label><input id="q_food" data-k="plat" placeholder="Question très importante, évidemment."></article>
+    <article class="question-card"><label for="q_free">6. Ton dimanche idéal ressemble à quoi ?</label><textarea id="q_free" data-k="dimanche" placeholder="Repos, sortie, famille, aventure…"></textarea></article>
+    <article class="question-card"><label for="q_trip">7. Une destination qui te fait rêver ?</label><input id="q_trip" data-k="voyage" placeholder="Ville, pays, plage, montagne…"></article>
+    <article class="question-card"><label for="q_hobby">8. Une passion ou un sujet dont tu pourrais parler des heures ?</label><textarea id="q_hobby" data-k="passion" placeholder="Je suis curieux de savoir !"></textarea></article>
+  </div>
+</section>
+
+<section class="wizard-step section choices-section" id="dilemmas">
+  <div class="section-head"><span>04 · PETITS DILEMMES</span><h2>Tu es plutôt <em>quelle team ?</em></h2><p>Choisis au feeling. Il n'y a pas de mauvaise réponse, sauf peut-être l'ananas sur la pizza. (Je plaisante. Enfin presque.)</p></div>
+  <div id="dilemmaList" class="dilemma-list"></div>
+</section>
+
+<section class="wizard-step section envelopes-section" id="envelopes">
+  <div class="section-head"><span>05 · ENVELOPPES MYSTÈRES</span><h2>Trois enveloppes, <em>trois surprises.</em></h2><p>Ouvre celles qui t'intriguent. Chaque enveloppe cache une question différente.</p></div>
+  <div class="envelopes">
+    <button class="envelope" data-envelope="fun"><span>✉</span><b>La drôle</b><small>On ne se prend pas au sérieux</small></button>
+    <button class="envelope" data-envelope="curious"><span>✧</span><b>La curieuse</b><small>Un peu plus sur toi</small></button>
+    <button class="envelope" data-envelope="sweet"><span>♡</span><b>La sincère</b><small>Les petites choses qui comptent</small></button>
+  </div>
+  <div class="envelope-answer hidden" id="envelopeAnswer"><div class="eyebrow">TON PETIT DÉFI</div><h3 id="envelopeQuestion"></h3><textarea id="envelopeText" placeholder="Seulement si tu as envie de répondre…"></textarea><button class="button primary" id="saveEnvelope">Garder ma réponse ♡</button></div>
+</section>
+
+<section class="wizard-step section activities-section" id="activities">
+  <div class="section-head"><span>06 · ON POURRAIT FAIRE QUOI ?</span><h2>Le mini catalogue <em>des sorties.</em></h2><p>J'ai préparé plusieurs idées. Tu peux en sélectionner plusieurs, on n'est pas obligés de tout faire le même jour. 😂</p></div>
+  <div class="activity-grid">
+    <button class="activity" data-multi="activities" data-v="Café cosy"><span>☕</span><b>Café cosy</b><small>Boire quelque chose et discuter sans regarder l'heure.</small></button>
+    <button class="activity" data-multi="activities" data-v="Brunch"><span>🥐</span><b>Brunch</b><small>Le petit-déjeuner, mais en version événement.</small></button>
+    <button class="activity" data-multi="activities" data-v="Balade à Paris"><span>🌆</span><b>Balade à Paris</b><small>Flâner, découvrir un joli coin et papoter.</small></button>
+    <button class="activity" data-multi="activities" data-v="Musée / exposition"><span>🖼️</span><b>Musée / expo</b><small>Choisir notre œuvre préférée. Même si c'est le distributeur.</small></button>
+    <button class="activity" data-multi="activities" data-v="Aquarium"><span>🐠</span><b>Aquarium</b><small>Regarder les poissons vivre leur meilleure vie.</small></button>
+    <button class="activity" data-multi="activities" data-v="Cinéma"><span>🎬</span><b>Cinéma</b><small>Débattre ensuite pour savoir si la fin était bien.</small></button>
+    <button class="activity" data-multi="activities" data-v="Bowling"><span>🎳</span><b>Bowling</b><small>Je promets de ne pas célébrer un strike comme une victoire olympique.</small></button>
+    <button class="activity" data-multi="activities" data-v="Mini-golf"><span>⛳</span><b>Mini-golf</b><small>Compétition amicale. Le mot important est « amicale ».</small></button>
+    <button class="activity" data-multi="activities" data-v="Escape game"><span>🗝️</span><b>Escape game</b><small>Voir si on sait résoudre des énigmes sous pression.</small></button>
+    <button class="activity" data-multi="activities" data-v="Restaurant"><span>🍝</span><b>Restaurant</b><small>Tester une bonne adresse et parler de tout.</small></button>
+    <button class="activity" data-multi="activities" data-v="Parc / pique-nique"><span>🧺</span><b>Parc / pique-nique</b><small>Simple, joli, et probablement quelques photos.</small></button>
+    <button class="activity" data-multi="activities" data-v="Activité surprise"><span>🎁</span><b>Surprise</b><small>On décide ensemble. Suspense garanti.</small></button>
+  </div>
+  <div id="monkeySurprise" class="monkey-surprise hidden">
+    <img src="assets/singe-surprise.webp" alt="La surprise du petit singe">
+    <p>EUGÉNIE, JE TE PRÉSENTE LE COMITÉ DE VALIDATION. 🐒😂</p>
+  </div>
+  <div class="planner">
+    <div class="planner-head"><div><span class="eyebrow">LE PETIT CALENDRIER</span><h3>Quand serais-tu disponible ?</h3><p>Choisis une date indicative. Rien n'est réservé ou confirmé.</p></div><div class="planner-icon">📅</div></div>
+    <div class="calendar-controls"><button id="prevMonth" aria-label="Mois précédent">‹</button><b id="monthLabel"></b><button id="nextMonth" aria-label="Mois suivant">›</button></div>
+    <div class="calendar-grid" id="calendarGrid"></div>
+    <div class="calendar-picked" id="calendarPicked">Aucune date sélectionnée pour le moment.</div>
+    <label>Quel moment te conviendrait ?</label>
+    <div class="pill-choices"><button data-k="moment" data-v="En journée">☀️ Journée</button><button data-k="moment" data-v="Fin d'après-midi">🌇 Fin d'après-midi</button><button data-k="moment" data-v="En soirée">🌙 Soirée</button><button data-k="moment" data-v="À voir ensemble">À voir ensemble</button></div>
+    <label for="customActivity">Une autre activité que tu aimerais faire ?</label><textarea id="customActivity" data-k="autreActivite" placeholder="Je suis ouvert à tes propositions…"></textarea>
+    <div class="scenario" id="scenario">Ton petit programme apparaîtra ici. ♡</div>
+  </div>
+</section>
+
+<section class="wizard-step section values-section" id="values">
+  <div class="section-head"><span>07 · UN PEU PLUS PERSONNEL</span><h2>Ce qui compte <em>pour toi.</em></h2><p>Quelques questions plus profondes, mais toujours sans obligation. On peut aussi garder ça pour une vraie conversation.</p></div>
+  <div class="question-grid">
+    <article class="question-card"><label for="q_quality">9. Quelle qualité tu apprécies le plus chez quelqu'un ?</label><textarea id="q_quality" data-k="qualite"></textarea></article>
+    <article class="question-card"><label for="q_attention">10. Quelle petite attention te fait vraiment plaisir ?</label><textarea id="q_attention" data-k="attention"></textarea></article>
+    <article class="question-card"><label for="q_trust">11. Pour toi, qu'est-ce qui construit la confiance ?</label><textarea id="q_trust" data-k="confiance"></textarea></article>
+    <article class="question-card"><label for="q_connexion">12. Tu crois au feeling immédiat ou à une complicité qui se construit ?</label><textarea id="q_connexion" data-k="feeling"></textarea></article>
+    <article class="question-card"><label for="q_goal">13. Un projet ou rêve que tu aimerais réaliser ?</label><textarea id="q_goal" data-k="reve"></textarea></article>
+    <article class="question-card"><label for="q_random">14. Une anecdote improbable sur toi ?</label><textarea id="q_random" data-k="anecdote"></textarea></article>
+  </div>
+</section>
+
+<section class="wizard-step section pause-section">
+  <div class="pause-card">
+    <div class="pause-copy"><span class="eyebrow">08 · BONUS DÉTENTE</span><h2>Tu as mérité une pause.</h2><p>Tu peux lancer la petite vidéo, respirer, et reprendre quand tu veux. Aucun chrono, aucun examen final.</p><div class="script">PS : tu peux aussi m'envoyer une note sur 10 pour ce site. Je promets d'accepter la critique. 😭</div></div>
+    <div class="pause-video"><video controls playsinline preload="metadata"><source src="assets/moment-de-pause.mp4" type="video/mp4">Vidéo non prise en charge.</video><span>Une fleur qui s'ouvre. Un peu comme cette conversation, peut-être. 🌸</span></div>
+  </div>
+</section>
+
+<section class="wizard-step section your-turn" id="yourturn">
+  <div class="section-head"><span>09 · À TON TOUR</span><h2>Tu peux aussi <em>m'interroger.</em></h2><p>La curiosité fonctionne dans les deux sens. Demande-moi ce que tu veux — même une question complètement aléatoire.</p></div>
+  <div class="question-grid">
+    <article class="question-card"><label for="q_ask">15. Qu'aimerais-tu savoir sur moi, Nathan ?</label><textarea id="q_ask" data-k="questionNathan" placeholder="Je répondrai avec plaisir…"></textarea></article>
+    <article class="question-card"><label for="q_tell">16. Une chose que tu aimerais me raconter ?</label><textarea id="q_tell" data-k="raconter"></textarea></article>
+    <article class="question-card"><label for="q_rate">17. La note du site sur 10 ? (je suis prêt psychologiquement)</label><input id="q_rate" type="number" min="0" max="10" data-k="noteSite" placeholder="/10"></article>
+    <article class="question-card"><label for="q_last">18. Ton petit mot de fin ?</label><textarea id="q_last" data-k="dernierMot" placeholder="Le mot de la fin t'appartient."></textarea></article>
+  </div>
+</section>
+
+
+<section class="wizard-step section bible-section" id="bible">
+  <div class="bible-card">
+    <div class="bible-mark">✦</div>
+    <span class="eyebrow">UN PETIT CLIN D’ŒIL BIBLIQUE</span>
+    <h2>Une référence… <em>avec un sourire.</em></h2>
+    <p class="bible-intro">Je voulais glisser une petite référence biblique, parce que certaines paroles méritent qu'on s'y arrête — même au milieu d'une tentative de séduction. 😄</p>
+    <blockquote>« Ne livre pas ta vigueur aux femmes, Et tes voies à celles qui perdent les rois. »<cite>Proverbes 31:3 · Louis Segond 1910</cite></blockquote>
+    <p>Alors, rassure-toi : je garde ma vigueur, mon bon sens et ma liberté. 😂 Plus sérieusement, je prends ce verset comme un rappel à rester maître de ses choix et à ne pas perdre ses valeurs. Une belle rencontre doit nous élever, pas nous détourner de ce qui compte.</p>
+    <p class="bible-last">Et si cette rencontre commençait simplement par une conversation ?</p>
+  </div>
+</section>
+
+<section class="wizard-step section final-section" id="final">
+  <div class="final-card">
+    <div class="big-heart">♡</div><span class="eyebrow">10 · UN MOT SINCÈRE</span>
+    <h2>Eugénie, ton sourire a <em>retenu mon attention.</em></h2>
+    <p>Je vais être honnête : ton sourire a attiré mon regard. Mais je ne veux pas m'arrêter à un joli regard. Ce qui m'intéresse vraiment, c'est de découvrir la femme derrière ce regard : son caractère, ses rêves, ses valeurs, son humour, ses envies et tout ce qui la rend unique.</p>
+    <p>J'ai créé cette petite parenthèse parce que tu mérites mieux qu'un message copié-collé. Je ne vais pas te promettre la lune dans un site internet : je préfère te montrer qui je suis, apprendre à te connaître et laisser les choses se construire naturellement. Si l'envie est partagée, j'aimerais vraiment te faire une place dans ma vie. Et si tu préfères prendre ton temps, je respecterai ça.</p>
+    <label>Est-ce que ça te ferait plaisir qu'on apprenne à se connaître ?</label>
+    <div class="pill-choices stacked"><button data-k="envie" data-v="Oui, avec plaisir">💗 Oui, avec plaisir</button><button data-k="envie" data-v="Pourquoi pas, tranquillement">🌷 Pourquoi pas, tranquillement</button><button data-k="envie" data-v="Je préfère discuter un peu d'abord">💬 Discutons d'abord</button><button data-k="envie" data-v="Je ne sais pas encore">😊 Je ne sais pas encore</button></div>
+    <label>Et une sortie, si le feeling passe ?</label>
+    <div class="pill-choices"><button data-k="sortieEnvie" data-v="Oui">Avec plaisir</button><button data-k="sortieEnvie" data-v="Peut-être plus tard">Peut-être plus tard</button><button data-k="sortieEnvie" data-v="Je préfère voir">On verra</button></div>
+    <div class="final-actions"><button class="button primary" id="showSummary">Voir mes réponses ♡</button></div><p class="soft final-note">Prends ton temps pour répondre. Le plus important, c’est que ce soit sincère. ♡</p>
+  </div>
+</section>
+
+<section class="wizard-step section summary-section hidden" id="summarySection">
+  <div class="summary-card"><span class="eyebrow">TON PETIT RÉCAPITULATIF</span><h2>Merci pour ce moment, Eugénie.</h2><p>Voici tes réponses réunies. Tu peux les enregistrer en PDF ou préparer un e-mail pour Nathan.</p>
+    <div id="summary"></div>
+    <div class="export-actions"><button class="button primary" id="pdfBtn">↓ Enregistrer en PDF</button><button class="button secondary" id="mailBtn">✉ Préparer un e-mail</button><button class="button secondary" id="copyBtn">Copier les réponses</button></div>
+    <p class="privacy">Tes réponses restent sur ton appareil. Rien n'est envoyé automatiquement. Le bouton e-mail ouvre ta messagerie avec un brouillon que tu peux vérifier et envoyer toi-même.</p>
+    <div class="script">Merci d'avoir pris le temps de découvrir cette petite attention. — Nathan ♡</div><div class="screenshot-callout"><span>📸</span><strong>EUGÉNIE, PRENDS UN SCREENSHOT DE CETTE PAGE ET ENVOIE-LE-MOI !</strong><small>Je veux voir ton verdict. 😭💙</small></div>
+  </div>
+</section>
+</main>
+<nav class="wizard-nav" id="wizardNav" aria-label="Navigation entre les étapes">
+  <button type="button" class="button secondary" id="prevStep">← Précédent</button>
+  <span id="stepCounter">Étape 1 / 10</span>
+  <button type="button" class="button primary" id="nextStep">Suivant →</button>
+</nav>
+<footer>Créé avec du code, une bonne intention et un humour en période d'essai. ✿</footer>
+<div id="toast" role="status"></div>
+<script src="script.js"></script>
+</body></html>
